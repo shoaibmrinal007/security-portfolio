@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shoaib Mrinal — Mobile Application Security Researcher, Bug Bounty Researcher, Web & API Security.">
+<title>Shoaib Mrinal | Security Researcher</title>
+<style>
+:root{--bg:#07090d;--card:#0e1219;--line:#202733;--text:#f4f7fb;--muted:#9ba6b7;--green:#35d07f;--purple:#9a8cff;--cyan:#55d6ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{max-width:1050px;margin:auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;letter-spacing:-.04em}.logo span{color:var(--green)}
+.navlinks{display:flex;gap:22px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--text)}
+.hero{padding:90px 0 70px;max-width:850px}.eyebrow{color:var(--green);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(46px,8vw,82px);line-height:.98;letter-spacing:-.065em;margin:16px 0 24px}
+.hero p{font-size:19px;color:var(--muted);max-width:720px}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:12px 17px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-weight:650}.btn.primary{background:var(--text);color:#07090d;border-color:var(--text)}.btn:hover{transform:translateY(-1px)}
+section{padding:62px 0;border-top:1px solid var(--line)}h2{font-size:30px;letter-spacing:-.04em;margin:0 0 25px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}.tag{display:inline-block;margin-top:16px;color:var(--green);font-size:12px;font-weight:700}
+.project{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:start}.project+.project{margin-top:14px}.project p{max-width:760px}.status{border:1px solid #294235;color:var(--green);border-radius:999px;padding:5px 9px;font-size:11px;white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:9px}.tool{border:1px solid var(--line);background:var(--card);padding:9px 12px;border-radius:10px;color:var(--muted);font-size:13px}
+.note{border-left:3px solid var(--purple);padding:16px 18px;background:#0d0d18;color:var(--muted);border-radius:0 12px 12px 0}
+footer{padding:40px 0 55px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:750px){.navlinks{display:none}.grid{grid-template-columns:1fr}.hero{padding-top:65px}h1{font-size:52px}.project{grid-template-columns:1fr}footer{display:block}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo">SM<span>.</span></div>
+  <div class="navlinks"><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">Security Researcher · Bangladesh</div>
+  <h1>Finding the edge cases others miss.</h1>
+  <p>I'm Shoaib Mrinal, an independent cybersecurity and bug bounty researcher focused on mobile application, Android, web, and API security.</p>
+  <div class="buttons">
+    <a class="btn primary" href="#research">View research</a>
+    <a class="btn" href="Shoaib_Mrinal_Cybersecurity_CV.pdf">Download CV</a>
+    <a class="btn" href="mailto:zeroaccess00@gmail.com">Contact me</a>
+  </div>
+</header>
+
+<section id="research">
+<h2>Selected security research</h2>
+<div class="card project">
+  <div><h3>Android Deep-Link / WebView Security Research</h3>
+  <p>Investigated Android deep-link handling and WebView request behavior in a crypto-wallet application. Research focused on cross-origin behavior, application-specific request headers, exported components, and controlled traffic analysis.</p><span class="tag">ANDROID · DEEP LINKS · WEBVIEW</span></div>
+  <div class="status">Responsible disclosure</div>
+</div>
+<div class="card project">
+  <div><h3>Trading Application Attack-Surface Research</h3>
+  <p>Performed static and dynamic analysis of an Android trading application, including manifest review, exported activities, deep-link configuration, API traffic observation, bundle inspection, and runtime logging.</p><span class="tag">MOBILE · API · REVERSE ENGINEERING</span></div>
+  <div class="status">Research</div>
+</div>
+<div class="card project">
+  <div><h3>Web & API Security Testing</h3>
+  <p>Security research across authentication flows, API behavior, client-side logic, exposed functionality, and application attack surfaces using controlled, authorized testing techniques.</p><span class="tag">WEB · API · AUTH</span></div>
+  <div class="status">Ongoing</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Security toolkit</h2>
+<div class="tools">
+<span class="tool">Android ADB</span><span class="tool">JADX</span><span class="tool">mitmproxy</span><span class="tool">logcat</span><span class="tool">dumpsys</span><span class="tool">Python</span><span class="tool">JavaScript</span><span class="tool">Git / GitHub</span><span class="tool">macOS / Linux CLI</span><span class="tool">Browser DevTools</span><span class="tool">HTTP / Web APIs</span><span class="tool">Responsible Disclosure</span>
+</div>
+</section>
+
+<section>
+<h2>What I focus on</h2>
+<div class="grid">
+<div class="card"><h3>Mobile Security</h3><p>Android application analysis, exported components, deep links, WebViews, IPC, runtime behavior and traffic inspection.</p></div>
+<div class="card"><h3>Web & API Security</h3><p>Authentication, authorization, API behavior, client-side attack surfaces and security misconfigurations.</p></div>
+<div class="card"><h3>Bug Bounty</h3><p>Controlled research, reproducible reports, clear impact analysis and responsible disclosure.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Research philosophy</h2>
+<div class="note">I prioritize reproducible findings, minimal-impact testing, clear evidence, and responsible disclosure. Public portfolio material is intentionally sanitized and does not include private credentials, session data, confidential bounty evidence, or undisclosed vulnerabilities.</div>
+</section>
+
+<section id="contact">
+<h2>Let's connect</h2>
+<p style="color:var(--muted);max-width:650px">For security research, responsible disclosure, freelance security testing, or collaboration.</p>
+<div class="buttons">
+<a class="btn primary" href="mailto:zeroaccess00@gmail.com">zeroaccess00@gmail.com</a>
+<a class="btn" href="https://github.com/shoaibmrinal007" target="_blank" rel="noopener">GitHub</a>
+</div>
+</section>
+
+<footer>
+<div>© 2026 Shoaib Mrinal</div>
+<div>Independent Security Researcher</div>
+</footer>
+</div>
+</body>
+</html>
